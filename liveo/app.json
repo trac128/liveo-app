@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Liveo",
+    "slug": "liveo",
+    "scheme": "liveo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true },
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.yourcompany.liveo" },
+    "android": { "package": "com.yourcompany.liveo" }
+  }
+}
